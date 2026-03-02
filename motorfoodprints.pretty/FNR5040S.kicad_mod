@@ -1,0 +1,136 @@
+(footprint "FNR5040S"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Choke, SMD, 10.4x10.4mm 4.8mm height")
+	(tags "Choke SMD")
+	(property "Reference" "REF**"
+		(at 2.25 5.1 0)
+		(layer "F.SilkS")
+		(uuid "9e821d44-2bba-4ea0-a333-c89fc59a41e6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "FNR5040S"
+		(at 0.55 -3.55 0)
+		(layer "F.Fab")
+		(uuid "33c7298f-7675-4575-b9fc-950d766eb91f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ab28063e-b9b0-40b5-8c90-94dbcb1e740c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5c1a3725-723a-43e8-88d4-165abbe3a8c6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -2.5 -2.5)
+		(end 2.5 2.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "85e3182c-d80c-4520-8382-33fb1e3a9871")
+	)
+	(fp_rect
+		(start -2.65 -2.65)
+		(end 2.65 2.65)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "b4f2c73f-bf66-40cf-80f5-b877fd6608a4")
+	)
+	(fp_rect
+		(start -2.45 -2.45)
+		(end 2.45 2.45)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "cd955d0f-60f8-400c-814c-9f91a0463248")
+	)
+	(fp_rect
+		(start -2 -1.25)
+		(end 2 1.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "55437699-f28f-4a58-b731-da22ad16f612")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.2 3.8 0)
+		(layer "F.Fab")
+		(uuid "3e804c70-cc68-4b0d-bd55-89bc14305dbb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 0 -1.85)
+		(size 4 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b0a217bc-d810-478a-b9a0-c3af37f4017c")
+	)
+	(pad "2" smd rect
+		(at 0 1.85)
+		(size 4 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2d3300e9-f165-4666-97ba-4c801aa435f6")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_10.4x10.4_H4.8.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

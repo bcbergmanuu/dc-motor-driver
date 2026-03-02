@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "motorfoodprints")(type "KiCad")(uri "/home/bergm006/kicad/esp32s3MotorDrive/motorfoodprints.pretty")(options "")(descr ""))
+)

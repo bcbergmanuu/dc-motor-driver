@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "motordriveLib")(type "KiCad")(uri "/home/bergm006/kicad/esp32s3MotorDrive/motordriveLib.kicad_sym")(options "")(descr ""))
+)
